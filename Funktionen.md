@@ -1,2 +1,7 @@
 ### derzeit implementierte Funktionen
 Die App umfasst die drei Hauptseiten "Verträge", "Kalender" und "Profil". Auf der "Verträgeseite" werden alle angelegten Verträge angezeigt. Hier können außerdem neue Verträge angelegt und bestehende Verträge bearbeitet oder gelöscht werden. Mit Klick auf einen Vertrag öffnet sich die Detailansicht und zusätzliche Informationen können eingesehen werden. Der Kalender bietet eine Übersicht über alle in den Verträgen hinterlegten Daten. Das Profil stellt eine klassische Übersicht über die Nutzerdaten zur verfügung und ermöglich unter anderem das Bearbeiten und löschen der Logindaten.
+
+### zukünftig geplante Funktionen
+In einem ersten Schritt sollen zukünftig Popup- und E-Mail-Benachrichtigungen für die im Kalender hinterlegten Daten realisiert werden. Auch sollen die Verträge auf der "Verträge"-Seite nach verschiedenen Kriterien sortiert und gefiltert werden können. Zusätzlich soll es dem Nutzer möglich sein die original Vertragsunterlagen an den Vertrag anzuhängen. In einem weiteren Schritt soll der in der App enthaltene Kalender exportiert und so in den Hauptkalender des Nutzers integriert werden können.
+Zusätzlich soll einen neuen Vertrag durch das einscannen der Vertragsunterlagen generieren werden können. Des weiteren soll es eine Anbindung an Vergleichsplattformen geben um aktuelle Verträge zu optimieren.
+Um die Sicherheit der App zu erhöhen soll außerdem das Passwort bereits im Frontend gehashed werden. Außerdem soll die Passwortrücksetzung implementiert werden.
