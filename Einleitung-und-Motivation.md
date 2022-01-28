@@ -1,0 +1,2 @@
+Der CTFL-Vertragsmanager soll dem Nutzer eine zentrale Plattform bieten, auf der er alle seine Verträge organisieren und verwalten kann. Dabei soll sich der Anwender von überall auf seinem Konto anmelden und seine Verträge abrufen können. Auf dem Smartphone besteht zusätzlich die Möglichkeit die Verträge auch offline einzusehen. 
+Mit der Nutzung unserer App können unerwartet hohe Kosten wegen verpasster Fristen vermieden werden.
