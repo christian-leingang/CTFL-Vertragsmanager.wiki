@@ -1,0 +1,2 @@
+Uns war es wichtig, dass die App über ein einfaches, ansprechendes und einheitliches Design verfügt. Aus diesem Grund haben wir ein klickbares Modell in [Figma](https://www.figma.com/) erstellt. Dieses ist unter folgendem [Link](https://www.figma.com/proto/tNzzgoQMN49njU15ywjfPN/Design-CTFL-Vertragsmanager?node-id=5%3A5&scaling=scale-down&page-id=0%3A1&starting-point-node-id=5%3A5) zu finden.
+Das von uns verwendete Logo haben wir mit [Hatchful](https://hatchful.shopify.com/de/) designed.
