@@ -161,11 +161,12 @@ userId: String
 
 **Request:**
 
-labelName: String labelColor: String
+- labelName: String 
+- labelColor: String
 
 **Response:**
 
-Object: Label
+- Object: Label
 
 ## `GET /api/labels` - Abfrage aller Labels
 
