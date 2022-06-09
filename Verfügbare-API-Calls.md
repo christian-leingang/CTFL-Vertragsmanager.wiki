@@ -147,7 +147,7 @@
 
 **URL-params:**
 
-userId: String
+- userId: String
 
 **Request:**
 
