@@ -1,5 +1,3 @@
-# Verfügbare API-Calls
-
 ## `POST /api/users` - Registration eines neuen Users
 
 **Request:**
