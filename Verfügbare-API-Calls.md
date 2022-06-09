@@ -71,7 +71,7 @@
 - refreshToken: String
 - userId: String
 
-## `POST /api/products` - Vertrag erstellen
+## `POST /api/contracts` - Vertrag erstellen
 
 **Request:**
 
@@ -91,7 +91,7 @@
 
 - Object: Vertrag
 
-## `PUT /api/products/:contractId` - Bearbeiten eines bereits existierenden Vertrages
+## `PUT /api/contracts/:contractId` - Bearbeiten eines bereits existierenden Vertrages
 
 **Url-params:**
 
@@ -115,7 +115,7 @@
 
 - Object: Vertrag
 
-## `GET /api/products/:contractId` - spezifischen Vertrag abrufen
+## `GET /api/contracts/:contractId` - spezifischen Vertrag abrufen
 
 **URL-params:**
 
@@ -129,7 +129,7 @@
 
 - Object: Vertrag
 
-## `DELETE /api/products/:contractId` - löschen eines spezifischen Vertrags
+## `DELETE /api/contracts/:contractId` - löschen eines spezifischen Vertrags
 
 **URL-params:**
 
