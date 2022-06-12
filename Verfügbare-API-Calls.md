@@ -49,6 +49,16 @@
 
 - Object: User
 
+## `PUT /api/forgotPassword` - Zurücksetzen des Passworts. Passwort wird an registrierte Email versendet.
+
+**Request:**
+
+- email: String
+
+**Response:**
+
+- Object: User
+
 ## `GET /api/sessions` - Abfrage alle aktiven Sessions
 
 **Request:**
