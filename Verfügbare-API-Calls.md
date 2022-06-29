@@ -49,11 +49,13 @@
 
 - Object: User
 
-## `PUT /api/forgotPassword` - Zurücksetzen des Passworts. Passwort wird an registrierte Email versendet.
+## `PUT /api/forgotPassword` - Zurücksetzen des Passworts. passwordClear wird an registrierte Email versendet. passwordHashed wird im Backend erneut gehashed und in der DB hinerlegt.
 
 **Request:**
 
 - email: String
+- passwordClear: String
+- passwordHashed: String
 
 **Response:**
 
